@@ -8,7 +8,7 @@ function App() {
   const [hex, setHex] = useState("#")
 
 function callColorChange(e) {
-  const value = "#" + e.target.value;
+  const value =  e.target.value;
 
   setInp(value);
   setColor("");
